@@ -10,16 +10,22 @@ $ git clone https://github.com/SpeedxPz/jellyfin-discord-music-bot.git
 $ cd jellyfin-discord-music-bot/
 ```
 
+## Step 1.5: NVM
+If you using NVM this repository contain .nvmrc just type
+```bash
+$ nvm use
+```
+
 ## Step 2: Install dependencies:
 
 ```bash
-$ yarn
+$ npm install
 ```
 
 ## Step 3: Start development mode
 
 ```bash
-$ yarn start:dev
+$ npm run start:dev
 ```
 
 <hr/>
