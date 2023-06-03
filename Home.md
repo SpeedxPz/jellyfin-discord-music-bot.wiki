@@ -4,5 +4,5 @@ You can run it on almost any device, that has sufficient storage and hardware ca
 
 **Here's what you should do**:
 1. Follow the [Creating Your Bot Account](https://github.com/SpeedxPz/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80Creating-your-discord-bot-account)
-2. Follow the [Download and Install Jellyfin Discord Music Bot](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Installation)
+2. Follow the [Download and Install Jellyfin Discord Music Bot](https://github.com/SpeedxPz/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80Bot-Installation)
 3. You're done! Enjoy :)
