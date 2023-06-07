@@ -16,3 +16,4 @@ These are the available command for using the bot:
 | ``/previous`` | - | Skip current playing and go back to previous song in the queue |
 | ``/go`` | track_no | Skip current playing and go to the specific track number in the queue |
 | ``/status`` | - | Display the bot status and Jellyfin server information |
+| ``/playyt`` | name*, type, mode, position | Search for an item from youtube and enqueue the track|
