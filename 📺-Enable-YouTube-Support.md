@@ -1,9 +1,9 @@
-# How to enable YouTube playback feature
-In order to enable the youtube playback, You will need the YouTube API Key to do this     
+# How to enable the YouTube playback feature
+In order to enable youtube playback, You will need the YouTube API Key to do this     
 This short guide will guide you through the process of setting up the Youtube playback
 
 ## Step 1: Get Your API Key
-This step requires you, to enable the API access on your google account
+This step requires you, to enable API access on your Google account
 
 ### Step 1.1: Creating Google Cloud Project
 Go to https://console.cloud.google.com/projectcreate and input the project name (this has to be unique) and press the ``Create`` button
@@ -11,7 +11,7 @@ Go to https://console.cloud.google.com/projectcreate and input the project name 
 
 ![image](https://pic.4th.in/images/2023/06/08/01.png)
 
-The creating process should take a few minutes, After that you will greet with ``Project Dashboard``
+The creating process should take a few minutes, After that you will greet with the ``Project Dashboard``
 
 ### Step 1.2: Enable the Youtube Data API v3
 On the side menu choose ``APIs & Services``.     
@@ -20,7 +20,7 @@ After that you will see the ``APIs & Services`` page, Then click the ``+ ENABLE 
 Search for ``Youtube Data API``     
 ![image](https://pic.4th.in/images/2023/06/08/02.png)
 
-Click ``ENABLE`` and wait process to be finished     
+Click ``ENABLE`` and wait for process to be finished     
 ![image](https://pic.4th.in/images/2023/06/08/03.png)
 
 ### Step 1.3: Creating API Key
@@ -33,7 +33,7 @@ Click ``+ CREATE CREDENTIALS > API Key`` and you will get the API Key, Save this
 ![image](https://pic.4th.in/images/2023/06/08/APIKEY.png)
 
 ## Step 2: Enable the YouTube Feature on Bot
-You need to enable YouTube feature by specific the Environment Variable for bot
+You need to enable the YouTube feature by enter the Environment Variable for the bot
 
 | Variable | Value | Description |
 | -------- | ----------- | ------- |
