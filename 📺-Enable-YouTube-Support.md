@@ -38,4 +38,4 @@ You need to enable YouTube feature by specific the Environment Variable for bot
 | Variable | Value | Description |
 | -------- | ----------- | ------- |
 | YOUTUBE_ENABLED | true | Enable the youtube support
-| YOUTUBE_SEARCH_API_KEY | **Your APIKey Here** | Your API Key from step 1
+| YOUTUBE_SEARCH_API_KEY | **xxxxxxxxxxxxxxxxx** | Your API Key from step 1
