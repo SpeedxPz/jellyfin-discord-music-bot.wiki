@@ -46,7 +46,7 @@ Next, check the "message content intent" switch:
 ![image](https://user-images.githubusercontent.com/30572287/208374921-ab2afdee-8c8e-43bd-b624-daf3009864c1.png)
 
 
-Make sure to save your changes using the banner blow:
+Make sure to save your changes using the banner below:
 
 ![image](https://user-images.githubusercontent.com/30572287/208972892-8d635387-64e7-4197-b228-c2a57fda8b97.png)
 
