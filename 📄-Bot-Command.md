@@ -7,6 +7,7 @@ These are the available command for using the bot:
 | [``/help``](#help) | - | Display help screen and link for reporting bug |
 | [``/play``](#play) | name, type, mode, position  | Search for an item on your Jellyfin instance and enqueue the track |
 | [``/stop``](#stop) | - | Stop playing the track and clear all track in queue |
+| [``/playyt``](#playyt) | name, type, mode, position | Search for an item from youtube and enqueue the track. The name parameter can be a keyword or URL of a video or playlist|
 | [``/pause``](#pause) | - | Toggle the pause and play state |
 | [``/playing``](#playing) | - | Print the current playing song detail (This will keep updating for 5 minutes) |
 | [``/queue``](#queue) | page | Print the list of tracks in the queue (This will keep updating for 5 minutes) |
@@ -16,7 +17,7 @@ These are the available command for using the bot:
 | [``/previous``](#previous) | - | Skip the current playing and go back to the previous song in the queue |
 | [``/go``](#go) | track_no | Skip current playing and go to the specific track number in the queue |
 | [``/status``](#status) | - | Display the bot status and Jellyfin server information |
-| [``/playyt``](#playyt) | name, type, mode, position | Search for an item from youtube and enqueue the track. The name parameter can be a keyword or URL of a video or playlist|
+
 
 # Command Details
 ## /play
