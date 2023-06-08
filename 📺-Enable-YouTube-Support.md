@@ -17,19 +17,19 @@ The creating process should take a few minutes, After that you will greet with `
 On the side menu choose ``APIs & Services``.     
 After that you will see the ``APIs & Services`` page, Then click the ``+ ENABLE APIS AND SERVICES``
      
-Search for ``Youtube Data API``
+Search for ``Youtube Data API``     
 ![image](https://pic.4th.in/images/2023/06/08/02.png)
 
-Click ``ENABLE`` and wait process to be finished
+Click ``ENABLE`` and wait process to be finished     
 ![image](https://pic.4th.in/images/2023/06/08/03.png)
 
 ### Step 1.3: Creating API Key
 After you enabled the ``Youtube Data API v3`` you need to create the API Key to be able to access this API
      
-Go to ``APIs & Service > Credentials``
+Go to ``APIs & Service > Credentials``     
 ![image](https://pic.4th.in/images/2023/06/08/04.png)
       
-Click ``+ CREATE CREDENTIALS > API Key`` and you will get the API Key, Save this for later on
+Click ``+ CREATE CREDENTIALS > API Key`` and you will get the API Key, Save this for later on     
 ![image](https://pic.4th.in/images/2023/06/08/APIKEY.png)
 
 ## Step 2: Enable the YouTube Feature on Bot
